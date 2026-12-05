@@ -6,8 +6,8 @@
 window.VM_ANNOUNCEMENT = {
   enabled: true,
   mark: "✨",
-  title: "VerusMiner v6 is here",
-  text: "A new version of the app is available.",
+  title: "Releasing VerusMiner v6.1.0",
+  text: "Integrating new and improved 'VerusHash v2.3' enabling better mining security and chain hardening.",
   linkText: "Join the community on X",
   linkHref: "https://pangz-lab.github.io/link?s=verusminer.community.x"
 };

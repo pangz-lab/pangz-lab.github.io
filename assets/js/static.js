@@ -12,9 +12,9 @@ const appImages = {
     minerBaseScreen: baseUrl + "assets/img/verusminer/gallery/gallery-4.jpg"
 };
 const faqTemplate = `<li data-aos="fade-up" id="faq-PH_ACCORDION_INDEX">
-<i class="bx bx-help-circle icon-help"></i> <a data-bs-toggle="collapse" data-bs-target="#accordion-list-PH_ACCORDION_INDEX" class="collapsed">PH_ITEM_NUM PH_FAQ_Q<i class="bx bx-chevron-down icon-show"></i><i class="bx bx-chevron-up icon-close"></i></a>
-<div id="accordion-list-PH_ACCORDION_INDEX" class="collapse" data-bs-parent=".accordion-list">
-    PH_FAQ_A
+<i class="bx bx-help-circle icon-help"></i> <a data-bs-toggle="collapse" data-bs-target="#faq-panel-PH_ACCORDION_INDEX" class="collapsed">PH_ITEM_NUM PH_FAQ_Q<i class="bx bx-chevron-down icon-show"></i><i class="bx bx-chevron-up icon-close"></i></a>
+<div id="faq-panel-PH_ACCORDION_INDEX" class="collapse" data-bs-parent="#faqListContainer">
+  <div class="vm-acc-body">PH_FAQ_A</div>
 </div>
 </li>`;
 

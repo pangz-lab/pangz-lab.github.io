@@ -345,7 +345,7 @@
     "ft.copy": "&copy; 版权所有 <strong><span>VerusMiner</span></strong>。保留所有权利",
     "ft.designed": "设计来自",
     "announce.close": "关闭",
-    "announce.title": "正在发布 VerusMiner v6.1.0",
+    "announce.title": "正在发布 VerusMiner v6.2.0",
     "announce.text": "正在集成全新改进的 “VerusHash v2.3”，以提升挖矿安全性并加强链的防护。",
     "announce.link": "在 X 上加入社区"
   };
@@ -499,7 +499,7 @@
     "ft.copy": "&copy; Copyright <strong><span>VerusMiner</span></strong>. All Rights Reserved",
     "ft.designed": "デザイン：",
     "announce.close": "閉じる",
-    "announce.title": "VerusMiner v6.1.0 をリリースします",
+    "announce.title": "VerusMiner v6.2.0 をリリースします",
     "announce.text": "新しく改良された「VerusHash v2.3」を統合し、採掘の安全性とチェーンの強化を高めます。",
     "announce.link": "X のコミュニティに参加"
   };
@@ -653,7 +653,7 @@
     "ft.copy": "&copy; Copyright <strong><span>VerusMiner</span></strong>. Все права защищены",
     "ft.designed": "Дизайн:",
     "announce.close": "Закрыть",
-    "announce.title": "Выпускаем VerusMiner v6.1.0",
+    "announce.title": "Выпускаем VerusMiner v6.2.0",
     "announce.text": "Добавляем новый улучшенный VerusHash v2.3: выше безопасность майнинга и устойчивость сети.",
     "announce.link": "Сообщество в X"
   };
@@ -807,7 +807,7 @@
     "ft.copy": "&copy; कॉपीराइट <strong><span>VerusMiner</span></strong>. सर्वाधिकार सुरक्षित",
     "ft.designed": "डिज़ाइन:",
     "announce.close": "बंद करें",
-    "announce.title": "VerusMiner v6.1.0 जारी हो रहा है",
+    "announce.title": "VerusMiner v6.2.0 जारी हो रहा है",
     "announce.text": "नया और बेहतर 'VerusHash v2.3' जोड़ा जा रहा है, जिससे माइनिंग सुरक्षा बढ़ती है और चेन मजबूत होती है।",
     "announce.link": "X पर समुदाय से जुड़ें"
   };
@@ -961,7 +961,7 @@
     "ft.copy": "&copy; Copyright <strong><span>VerusMiner</span></strong>. All Rights Reserved",
     "ft.designed": "디자인:",
     "announce.close": "닫기",
-    "announce.title": "VerusMiner v6.1.0을 출시합니다",
+    "announce.title": "VerusMiner v6.2.0을 출시합니다",
     "announce.text": "새롭고 개선된 'VerusHash v2.3'을 통합하여 채굴 보안과 체인 강화를 높입니다.",
     "announce.link": "X에서 커뮤니티에 참여"
   };
@@ -1115,7 +1115,7 @@
     "ft.copy": "&copy; Copyright <strong><span>VerusMiner</span></strong>. Alle Rechte vorbehalten",
     "ft.designed": "Gestaltet von",
     "announce.close": "Schließen",
-    "announce.title": "VerusMiner v6.1.0 wird veröffentlicht",
+    "announce.title": "VerusMiner v6.2.0 wird veröffentlicht",
     "announce.text": "Die neue, verbesserte „VerusHash v2.3“ wird integriert und sorgt für mehr Mining-Sicherheit und eine stärkere Chain.",
     "announce.link": "Gemeinschaft auf X"
   };
@@ -1269,7 +1269,7 @@
     "ft.copy": "&copy; Copyright <strong><span>VerusMiner</span></strong>. Tous droits réservés",
     "ft.designed": "Conçu par",
     "announce.close": "Fermer",
-    "announce.title": "Publication de VerusMiner v6.1.0",
+    "announce.title": "Publication de VerusMiner v6.2.0",
     "announce.text": "Intégration du nouveau VerusHash v2.3 amélioré, pour une meilleure sécurité du minage et un renforcement de la chaîne.",
     "announce.link": "Rejoindre la communauté sur X"
   };

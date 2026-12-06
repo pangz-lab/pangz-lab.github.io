@@ -81,8 +81,9 @@ body.vm #header .container {
 }
 
 @media (min-width: 1400px) {
+  body.vm .container,
   body.vm #header .container {
-    max-width: 1320px;
+    max-width: 1480px;
   }
 }
 
@@ -1393,4 +1394,532 @@ body.vm .vm-story p {
   font-size: 16px;
   line-height: 1.55;
   color: var(--vm-text);
+}
+
+/* Desktop page window. Scoped so the phone hero on /verusminer/ stays a phone. */
+body.vm.vm-desktop .vm-logo-sub {
+  font-size: 0.55em;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--vm-blue);
+}
+
+body.vm.vm-desktop .vm-os {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 16px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+body.vm.vm-desktop .vm-os li {
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: var(--vm-blue-soft);
+  color: var(--vm-blue-deep);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+body.vm.vm-desktop .vm-hero-actions {
+  margin-top: 18px;
+}
+
+body.vm.vm-desktop .vm-stage {
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 14px;
+  min-height: 0;
+}
+
+body.vm.vm-desktop .vm-window {
+  width: min(520px, 100%);
+  background: #fff;
+  border: 1px solid var(--vm-line);
+  border-radius: 18px;
+  box-shadow:
+    0 24px 50px rgba(25, 50, 105, 0.16),
+    0 2px 0 rgba(255, 255, 255, 0.8) inset;
+  overflow: hidden;
+  position: relative;
+  z-index: 1;
+}
+
+body.vm.vm-desktop .vm-window-bar {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  height: 38px;
+  padding: 0 14px;
+  background: #f3f6fb;
+  border-bottom: 1px solid var(--vm-line);
+}
+
+body.vm.vm-desktop .vm-window-bar i {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #d5deee;
+  font-style: normal;
+}
+
+body.vm.vm-desktop .vm-window-bar strong {
+  margin-left: 8px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--vm-ink);
+}
+
+body.vm.vm-desktop .vm-window-body {
+  display: flex;
+  min-height: 280px;
+}
+
+body.vm.vm-desktop .vm-window-rail {
+  width: 64px;
+  flex: 0 0 64px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  padding: 16px 0;
+  background: var(--vm-blue-soft);
+  color: var(--vm-blue);
+  font-size: 22px;
+}
+
+body.vm.vm-desktop .vm-window-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 8px;
+  padding: 28px 24px;
+  text-align: left;
+}
+
+body.vm.vm-desktop .vm-window-main img {
+  width: 64px;
+  height: 64px;
+}
+
+body.vm.vm-desktop .vm-window-main strong {
+  color: var(--vm-ink);
+  font-size: 22px;
+  letter-spacing: -0.03em;
+}
+
+body.vm.vm-desktop .vm-window-main span {
+  color: var(--vm-muted);
+  font-size: 14px;
+}
+
+body.vm.vm-desktop .vm-window {
+  flex: 1 1 100%;
+}
+
+body.vm.vm-desktop .vm-float,
+body.vm.vm-desktop .vm-float-a,
+body.vm.vm-desktop .vm-float-b {
+  position: static;
+  width: min(240px, 100%);
+}
+
+body.vm.vm-desktop .vm-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+body.vm.vm-desktop .vm-gallery-grid .vm-window-body {
+  min-height: 180px;
+}
+
+body.vm.vm-desktop .vm-gallery-grid .vm-window-main strong {
+  font-size: 18px;
+}
+
+body.vm.vm-desktop .vm-sha {
+  display: block;
+  margin-top: 10px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: #fff;
+  border: 1px solid var(--vm-line);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 13px;
+  word-break: break-all;
+  color: var(--vm-ink);
+}
+
+body.vm.vm-desktop .vm-code {
+  margin: 12px 0 0;
+  padding: 14px 16px;
+  border-radius: 12px;
+  background: #193269;
+  color: #f4f7fb;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 14px;
+  line-height: 1.55;
+  white-space: pre;
+  overflow-x: auto;
+}
+
+body.vm.vm-desktop .vm-win-note {
+  margin-top: 16px;
+}
+
+@media (max-width: 991.98px) {
+  body.vm.vm-desktop .vm-gallery-grid {
+    grid-template-columns: 1fr;
+  }
+
+  body.vm.vm-desktop .vm-os {
+    justify-content: center;
+  }
+}
+
+/* How a pool pays. Mobile page only; the desktop page has no #earning. */
+body.vm .vm-earn-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 22px;
+  margin-bottom: 22px;
+}
+
+body.vm .vm-earn-card {
+  background: #fff;
+  border: 1px solid var(--vm-line);
+  border-radius: 22px;
+  padding: 26px 24px 24px;
+  box-shadow: var(--vm-shadow);
+}
+
+body.vm .vm-earn-card h3 {
+  margin: 0 0 8px;
+  color: var(--vm-ink);
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+body.vm .vm-earn-card p {
+  margin: 0;
+  color: var(--vm-text);
+  line-height: 1.55;
+}
+
+body.vm .vm-earn-card p + p {
+  margin-top: 12px;
+}
+
+body.vm .vm-earn-cap,
+body.vm .vm-earn-same {
+  margin-top: 14px;
+  color: var(--vm-muted);
+  font-size: 14px;
+}
+
+body.vm .vm-earn-same {
+  color: var(--vm-blue-deep);
+  font-weight: 700;
+  text-align: center;
+}
+
+body.vm .vm-earn-belief,
+body.vm .vm-earn-pair {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 28px;
+  margin-top: 22px;
+  padding: 18px 12px 8px;
+  border-radius: 16px;
+  background: var(--vm-bg);
+}
+
+body.vm .vm-earn-pair {
+  align-items: center;
+}
+
+body.vm .vm-earn-col,
+body.vm .vm-earn-pair article {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  min-width: 108px;
+  text-align: center;
+}
+
+body.vm .vm-earn-speed {
+  display: block;
+  width: 54px;
+  border-radius: 12px 12px 6px 6px;
+  background: linear-gradient(#9eb6ef, var(--vm-blue));
+}
+
+body.vm .vm-earn-speed.is-low { height: 64px; }
+body.vm .vm-earn-speed.is-high { height: 112px; }
+
+body.vm .vm-earn-coins {
+  display: flex;
+  flex-direction: column-reverse;
+  gap: 4px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+body.vm .vm-earn-coins li {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, #ffe08a, #e2a51a 62%, #b47b08);
+  box-shadow: inset 0 -2px 0 rgba(120, 78, 0, 0.25);
+}
+
+body.vm .vm-earn-col strong,
+body.vm .vm-earn-rate {
+  color: var(--vm-ink);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+
+body.vm .vm-earn-pair article {
+  align-items: center;
+  justify-content: flex-start;
+  background: #fff;
+  border: 1px solid var(--vm-line);
+  border-radius: 18px;
+  padding: 16px 18px 14px;
+  min-width: 180px;
+}
+
+body.vm .vm-earn-pair article i {
+  font-size: 28px;
+  color: var(--vm-blue);
+}
+
+body.vm .vm-earn-pair h4 {
+  margin: 0;
+  color: var(--vm-ink);
+  font-size: 16px;
+}
+
+body.vm .vm-earn-rate {
+  margin: 0;
+  font-size: 28px;
+}
+
+body.vm .vm-earn-shares {
+  margin: 0;
+  color: var(--vm-blue-deep);
+  font-weight: 700;
+}
+
+body.vm .vm-earn-eq {
+  margin: 0;
+  color: var(--vm-blue);
+  font-size: 42px;
+  font-weight: 800;
+  line-height: 1;
+}
+
+body.vm .vm-earn-example,
+body.vm .vm-earn-split {
+  margin-bottom: 22px;
+}
+
+body.vm .vm-earn-barline {
+  display: flex;
+  height: 28px;
+  margin-top: 18px;
+  border-radius: 999px;
+  overflow: hidden;
+  background: #e7ebf3;
+}
+
+body.vm .vm-earn-barline span { display: block; height: 100%; }
+body.vm .vm-earn-barline .is-a,
+body.vm .vm-earn-legend .is-a { background: #3165d4; }
+body.vm .vm-earn-barline .is-b,
+body.vm .vm-earn-legend .is-b { background: #6f93e4; }
+body.vm .vm-earn-barline .is-rest,
+body.vm .vm-earn-legend .is-rest { background: #d5deee; }
+body.vm .vm-earn-barline .is-a,
+body.vm .vm-earn-barline .is-b { flex: 2; }
+body.vm .vm-earn-barline .is-rest { flex: 6; }
+
+body.vm .vm-earn-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px 22px;
+  margin: 14px 0 0;
+  padding: 0;
+  list-style: none;
+  color: var(--vm-text);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+body.vm .vm-earn-legend li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+body.vm .vm-earn-legend i {
+  width: 12px;
+  height: 12px;
+  border-radius: 4px;
+  font-style: normal;
+}
+
+body.vm .vm-earn-line {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  width: 100%;
+  margin-top: 12px;
+  padding: 10px 12px;
+  border-radius: 14px;
+  background: #fff;
+  border: 1px solid var(--vm-line);
+}
+
+body.vm .vm-earn-line > span {
+  flex: 1 1 8rem;
+  min-width: 0;
+}
+
+body.vm .vm-earn-line strong {
+  color: var(--vm-ink);
+  font-size: 16px;
+}
+
+body.vm .vm-earn-line .vm-earn-coins {
+  flex-direction: row;
+}
+
+body.vm .vm-earn-result {
+  margin-top: 14px;
+  font-weight: 700;
+  color: var(--vm-blue-deep);
+}
+
+body.vm .vm-earn-still {
+  margin: 0 0 22px;
+  text-align: center;
+  font-weight: 700;
+  color: var(--vm-blue-deep);
+}
+
+body.vm .vm-earn-pools,
+body.vm .vm-earn-chain {
+  margin-bottom: 22px;
+}
+
+body.vm .vm-earn-switch-phone {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin: 18px 0 0;
+  color: var(--vm-ink);
+  font-weight: 700;
+}
+
+body.vm .vm-earn-switch-phone .bx {
+  color: var(--vm-blue);
+  font-size: 34px;
+  line-height: 1;
+}
+
+body.vm .vm-earn-pools .vm-earn-belief {
+  margin-top: 12px;
+}
+
+body.vm .vm-earn-pools .vm-earn-col span {
+  color: var(--vm-muted);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+body.vm .vm-earn-race {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-top: 18px;
+}
+
+body.vm .vm-earn-racers {
+  flex: 1;
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+  height: 92px;
+  padding: 0 8px 8px;
+  border-bottom: 2px solid var(--vm-line);
+}
+
+body.vm .vm-earn-racers span {
+  flex: 1;
+  border-radius: 8px 8px 3px 3px;
+  background: linear-gradient(#9eb6ef, var(--vm-blue));
+}
+
+body.vm .vm-earn-racers .r1 { height: 28px; }
+body.vm .vm-earn-racers .r2 { height: 66px; }
+body.vm .vm-earn-racers .r3 { height: 44px; }
+body.vm .vm-earn-racers .r4 { height: 84px; }
+
+body.vm .vm-earn-gate {
+  flex: 0 0 auto;
+  min-width: 128px;
+  text-align: center;
+  padding: 14px 12px;
+  border-radius: 16px;
+  background: var(--vm-blue);
+  color: #fff;
+}
+
+body.vm .vm-earn-gate strong,
+body.vm .vm-earn-gate span {
+  display: block;
+}
+
+body.vm .vm-earn-gate strong {
+  font-size: 18px;
+}
+
+body.vm .vm-earn-gate span {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+@media (max-width: 991.98px) {
+  body.vm .vm-earn-grid,
+  body.vm .vm-earn-pair {
+    grid-template-columns: 1fr;
+    display: grid;
+  }
+
+  body.vm .vm-earn-race {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  body.vm .vm-earn-belief {
+    display: flex;
+  }
+
+  body.vm .vm-earn-eq {
+    text-align: center;
+  }
 }

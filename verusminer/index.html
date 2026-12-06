@@ -16,7 +16,7 @@
     content="verus,verusminer,mining,phone mining,verusminer setting qr, qr setting verus miner,easy phone mining,quick mining,passive income,business for noobs,noob mining,verus mining,verus coin mining">
   <meta name="theme-color" content="#3165D4" />
   <!-- Site build version (see VERSION / version.json). Bump those files to force cache reset. -->
-  <meta name="verusminer-site-version" content="2026.12.05.5" />
+  <meta name="verusminer-site-version" content="2026.12.06.5" />
   <link rel="canonical" href="https://pangz-lab.github.io/verusminer/" />
 
   <!-- Open Graph / Facebook / Google link previews -->
@@ -76,7 +76,7 @@
   <!-- Template Main CSS File -->
   <link href="../assets/css/style.css" rel="stylesheet">
   <link href="../assets/css/centered-card-gallery.css" rel="stylesheet">
-  <link href="../assets/css/verusminer.css?v=2026.12.05.5" rel="stylesheet">
+  <link href="../assets/css/verusminer.css?v=2026.12.06.5" rel="stylesheet">
 
   <!-- =======================================================
   * Template Name: VerusMiner
@@ -113,7 +113,6 @@
 
       <nav id="navbar" class="navbar">
         <ul>
-          <li><a class="nav-link scrollto active" href="#hero"><span data-i18n="nav.home">Home</span></a></li>
           <li><a class="nav-link scrollto" href="#features"><span data-i18n="nav.features">Features</span></a></li>
           <li>
             <a class="nav-link scrollto nav-mvm" href="#monitoring">
@@ -122,7 +121,9 @@
             </a>
           </li>
           <li><a class="nav-link scrollto" href="#community"><span data-i18n="nav.community">Community</span></a></li>
+          <li><a class="nav-link scrollto" href="#earning"><span data-i18n="nav.earning">Earning</span></a></li>
           <li><a class="nav-link scrollto" href="#downloads"><span data-i18n="nav.downloads">Downloads</span></a></li>
+          <li><a class="nav-link" href="/verusminer-desktop/"><span data-i18n="nav.desktop">Desktop</span></a></li>
           <li><a class="nav-link scrollto" href="#gallery"><span data-i18n="nav.gallery">Gallery</span></a></li>
           <li><a class="nav-link scrollto" href="#faq"><span data-i18n="nav.faq">FAQ</span></a></li>
           <li><a class="nav-link" href="/verusminer/release_dashboard.html" target="_blank"><span data-i18n="nav.charts">Charts</span></a></li>
@@ -363,6 +364,166 @@
             <span class="vm-ico vm-ico-amber"><i class="bx bx-heart"></i></span>
             <h3 data-i18n="c6.t">For the vision and the enthusiasm</h3>
             <p data-i18n="c6.d">The aim is to support the vision of the Verus community and the enthusiasm people bring to it. VerusMiner is here to help that along: more phones mining, more people able to take part, and a friendlier path into the coin.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= How earning works ======= -->
+    <section id="earning" class="vm-earn">
+      <div class="container" data-aos="fade-up">
+        <div class="section-title">
+          <h2 data-i18n="earn.title">How a pool pays</h2>
+          <p data-i18n="earn.lead">The MH/s number on the screen is not the paycheck. On a share-based pool, pay follows accepted shares.</p>
+        </div>
+
+        <div class="vm-earn-grid">
+          <article class="vm-earn-card">
+            <h3 data-i18n="earn.beliefT">The common picture</h3>
+            <p data-i18n="earn.beliefD">A phone showing 5 MH/s is expected to earn more than a phone showing 3 MH/s, because the number is bigger.</p>
+            <div class="vm-earn-belief" role="img" data-i18n-aria="earn.beliefAria" aria-label="A 5 MH/s phone is drawn with more coins than a 3 MH/s phone.">
+              <div class="vm-earn-col">
+                <span class="vm-earn-speed is-low"></span>
+                <ul class="vm-earn-coins is-low" aria-hidden="true"><li></li><li></li></ul>
+                <strong>3 MH/s</strong>
+              </div>
+              <div class="vm-earn-col">
+                <span class="vm-earn-speed is-high"></span>
+                <ul class="vm-earn-coins is-high" aria-hidden="true"><li></li><li></li><li></li><li></li></ul>
+                <strong>5 MH/s</strong>
+              </div>
+            </div>
+            <p class="vm-earn-cap" data-i18n="earn.beliefCap">In this picture, the taller speed gets the taller stack of coins.</p>
+          </article>
+
+          <article class="vm-earn-card">
+            <h3 data-i18n="earn.countT">What the pool counts</h3>
+            <p data-i18n="earn.countD">A share is work the pool accepts. PPS pays each accepted share. PPLNS and proportional pools split a block reward by the shares in that round. The split uses the share count. LuckPool scores Verus with PPLTS, a share-based method. Vipor scores Verus with PPLNS.</p>
+          </article>
+        </div>
+
+        <div class="vm-earn-card vm-earn-example">
+          <h3 data-i18n="earn.exT">Same shares, same pay</h3>
+          <p data-i18n="earn.exD">Two phones mine the same pool at the same time. The pool accepts 2,000 equal shares from each.</p>
+          <div class="vm-earn-pair" role="img" data-i18n-aria="earn.pairAria" aria-label="Both phones have 2,000 equal shares and the same stack of coins.">
+            <article>
+              <i class="bx bx-mobile-alt" aria-hidden="true"></i>
+              <h4 data-i18n="earn.aName">Phone A</h4>
+              <p class="vm-earn-rate">3 MH/s</p>
+              <p class="vm-earn-shares" data-i18n="earn.shareLine">2,000 equal shares</p>
+              <ul class="vm-earn-coins" aria-hidden="true"><li></li><li></li><li></li></ul>
+            </article>
+            <p class="vm-earn-eq" aria-hidden="true">=</p>
+            <article>
+              <i class="bx bx-mobile-alt" aria-hidden="true"></i>
+              <h4 data-i18n="earn.bName">Phone B</h4>
+              <p class="vm-earn-rate">5 MH/s</p>
+              <p class="vm-earn-shares" data-i18n="earn.shareLine">2,000 equal shares</p>
+              <ul class="vm-earn-coins" aria-hidden="true"><li></li><li></li><li></li></ul>
+            </article>
+          </div>
+          <p class="vm-earn-same" data-i18n="earn.same">Same pay for this round</p>
+          <p data-i18n="earn.note">The phone at 5 MH/s is faster. In this round both phones handed in the same shares, so the pool gives them the same cut. The speed number is not what gets paid.</p>
+        </div>
+
+        <div class="vm-earn-card vm-earn-split">
+          <h3 data-i18n="earn.splitT">One block reward, split by shares</h3>
+          <p data-i18n="earn.splitD">A found block pays one reward. The pool divides that reward by accepted shares. These two phones hold the same share count, so their slices match. Every other miner is paid from the same reward, by their own shares.</p>
+          <div class="vm-earn-barline" role="img" data-i18n-aria="earn.splitAria" aria-label="One block reward. Phone A and Phone B take equal slices. The rest of the pool takes the remaining slice.">
+            <span class="is-a"></span>
+            <span class="is-b"></span>
+            <span class="is-rest"></span>
+          </div>
+          <ul class="vm-earn-legend">
+            <li><i class="is-a"></i> <span data-i18n="earn.aName">Phone A</span> · 2,000</li>
+            <li><i class="is-b"></i> <span data-i18n="earn.bName">Phone B</span> · 2,000</li>
+            <li><i class="is-rest"></i> <span data-i18n="earn.rest">The rest of the pool</span></li>
+          </ul>
+        </div>
+
+        <div class="vm-earn-grid">
+          <article class="vm-earn-card">
+            <h3 data-i18n="earn.roundT">One round</h3>
+            <p data-i18n="earn.roundD">Same pool, same moment. Luck can give both phones the same accepted shares.</p>
+            <div class="vm-earn-line">
+              <strong>3 MH/s</strong>
+              <span data-i18n="earn.shareLine">2,000 equal shares</span>
+              <ul class="vm-earn-coins" aria-hidden="true"><li></li><li></li><li></li></ul>
+            </div>
+            <div class="vm-earn-line">
+              <strong>5 MH/s</strong>
+              <span data-i18n="earn.shareLine">2,000 equal shares</span>
+              <ul class="vm-earn-coins" aria-hidden="true"><li></li><li></li><li></li></ul>
+            </div>
+            <p class="vm-earn-result" data-i18n="earn.roundPay">Same pay. The slower phone still earned.</p>
+          </article>
+          <article class="vm-earn-card">
+            <h3 data-i18n="earn.dayT">A long day</h3>
+            <p data-i18n="earn.dayD">When luck is ordinary, 5 MH/s finds about 5 shares for every 3 found at 3 MH/s. A day at that pace can look like this.</p>
+            <div class="vm-earn-line">
+              <strong>3 MH/s</strong>
+              <span data-i18n="earn.dayLineA">3,000 equal shares</span>
+              <ul class="vm-earn-coins" aria-hidden="true"><li></li><li></li><li></li></ul>
+            </div>
+            <div class="vm-earn-line">
+              <strong>5 MH/s</strong>
+              <span data-i18n="earn.dayLineB">5,000 equal shares</span>
+              <ul class="vm-earn-coins" aria-hidden="true"><li></li><li></li><li></li><li></li><li></li></ul>
+            </div>
+            <p class="vm-earn-result" data-i18n="earn.dayPay">The extra pay is the extra shares.</p>
+          </article>
+        </div>
+
+        <p class="vm-earn-still" data-i18n="earn.still">A lower hashrate is still earning. It is not a phone that failed.</p>
+
+        <div class="vm-earn-card vm-earn-pools">
+          <h3 data-i18n="earn.poolT">Same phone, another pool</h3>
+          <p data-i18n="earn.poolD">Keep the phone, the settings, and the network the same. Point that phone at a different pool, and the MH/s number can change. That happens in real mining.</p>
+          <div class="vm-earn-switch" role="img" data-i18n-aria="earn.poolAria" aria-label="One phone. Pool A shows a higher MH/s reading than Pool B.">
+            <p class="vm-earn-switch-phone"><i class="bx bx-mobile-alt" aria-hidden="true"></i> <span data-i18n="earn.poolPhone">Same phone</span></p>
+            <div class="vm-earn-belief">
+              <div class="vm-earn-col">
+                <span class="vm-earn-speed is-high"></span>
+                <strong data-i18n="earn.poolA">Pool A</strong>
+                <span data-i18n="earn.poolHigh">Higher reading</span>
+              </div>
+              <div class="vm-earn-col">
+                <span class="vm-earn-speed is-low"></span>
+                <strong data-i18n="earn.poolB">Pool B</strong>
+                <span data-i18n="earn.poolLow">Lower reading</span>
+              </div>
+            </div>
+          </div>
+          <p class="vm-earn-same" data-i18n="earn.poolCap">The phone stayed the same. The reading changed.</p>
+          <p data-i18n="earn.poolWhy">The pool builds that MH/s number from the shares it accepts. Each pool sets its own share difficulty and counts on its own clock. A pool that sits farther away can also miss some shares. When the accepted work changes, the MH/s number changes with it.</p>
+        </div>
+
+        <div class="vm-earn-card vm-earn-chain">
+          <h3 data-i18n="earn.chainT">One block, and every phone is in that race</h3>
+          <p data-i18n="earn.chainD">Verus adds a block about once a minute. About half of those blocks are mined and about half are staked. The chain keeps one winning solution for each block. A fast phone and a slow phone are both trying for that same mined block. More speed raises the chance of being the one. It does not open a second block.</p>
+          <div class="vm-earn-race" role="img" data-i18n-aria="earn.chainAria" aria-label="Phones of different speeds all face one block that arrives about once a minute.">
+            <div class="vm-earn-racers" aria-hidden="true">
+              <span class="r1"></span>
+              <span class="r2"></span>
+              <span class="r3"></span>
+              <span class="r4"></span>
+            </div>
+            <div class="vm-earn-gate">
+              <strong data-i18n="earn.blockMark">1 block</strong>
+              <span data-i18n="earn.blockTime">about 1 minute</span>
+            </div>
+          </div>
+          <p data-i18n="earn.diffD">Difficulty changes as the whole network speeds up or slows down, so blocks stay near that pace. After difficulty rises, the same phone finds fewer shares. Share difficulty moves as well: 2,000 easy shares are not worth 2,000 harder shares.</p>
+        </div>
+
+        <div class="vm-earn-grid">
+          <article class="vm-earn-card">
+            <h3 data-i18n="earn.maxT">Pushed to the limit</h3>
+            <p data-i18n="earn.maxD">Using every core, all the time, runs the phone hotter and works the battery harder. Over a long run the phone wears out sooner. While it lasts, it usually finds more shares.</p>
+          </article>
+          <article class="vm-earn-card">
+            <h3 data-i18n="earn.lowT">A lower, steady speed</h3>
+            <p data-i18n="earn.lowD">A lower hashrate still hands in shares, and the pool still pays those shares. The phone stays cooler and the battery is worked less, so it can keep mining longer.</p>
           </article>
         </div>
       </div>
@@ -784,7 +945,9 @@
               <li><i class="bx bx-chevron-right"></i> <a href="#features"><span data-i18n="nav.features">Features</span></a></li>
               <li><i class="bx bx-chevron-right"></i> <a href="#monitoring"><span data-i18n="nav.monitoring">MyVerusMiners</span></a></li>
               <li><i class="bx bx-chevron-right"></i> <a href="#community"><span data-i18n="nav.community">Community</span></a></li>
+              <li><i class="bx bx-chevron-right"></i> <a href="#earning"><span data-i18n="nav.earning">Earning</span></a></li>
               <li><i class="bx bx-chevron-right"></i> <a href="#downloads"><span data-i18n="nav.downloads">Downloads</span></a></li>
+              <li><i class="bx bx-chevron-right"></i> <a href="/verusminer-desktop/"><span data-i18n="nav.desktop">Desktop</span></a></li>
               <li><i class="bx bx-chevron-right"></i> <a href="#gallery"><span data-i18n="nav.gallery">Gallery</span></a></li>
               <li><i class="bx bx-chevron-right"></i> <a href="#faq"><span data-i18n="nav.faq">FAQ</span></a></li>
             </ul>
@@ -870,7 +1033,7 @@
   <!-- Template Main JS File -->
   <script src="../assets/js/main.js"></script>
   <script src="announcement.js?v=2026.12.05.7"></script>
-  <script src="i18n.js?v=2026.12.05.7"></script>
+  <script src="i18n.js?v=2026.12.06.5"></script>
   <script src="i18n-faq.js?v=2026.12.05.5"></script>
   <script>
     const screenWidth = $(document).width();

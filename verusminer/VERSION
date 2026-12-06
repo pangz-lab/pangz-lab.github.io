@@ -7,6 +7,6 @@
 #
 # Format: YYYY.MM.DD[.patch]  (edit freely)
 
-VERSION=2026.12.05.5
-UPDATED=2026-12-05
-NOTES=Accordion padding stays put when a step opens; download instructions are plain lists; footer credit is Pangz Lab
+VERSION=2026.12.06.5
+UPDATED=2026-12-06
+NOTES=Home is out of the top menu. The page column is wider from 1400px so the remaining links have room.

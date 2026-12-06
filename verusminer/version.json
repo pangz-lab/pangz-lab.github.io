@@ -1,7 +1,7 @@
 {
-  "version": "2026.12.05.5",
-  "updated": "2026-12-05",
-  "notes": "Accordion padding stays put when a step opens; download instructions are plain lists; footer credit is Pangz Lab",
+  "version": "2026.12.06.5",
+  "updated": "2026-12-06",
+  "notes": "Home is out of the top menu. The page column is wider from 1400px so the remaining links have room.",
   "assets": {
     "ogImage": "https://pangz-lab.github.io/assets/img/verusminer/og-cover.png",
     "favicon": "https://pangz-lab.github.io/verusminer/favicon.ico",

@@ -7,6 +7,6 @@
 #
 # Format: YYYY.MM.DD[.patch]  (edit freely)
 
-VERSION=2026.12.06.5
-UPDATED=2026-12-06
-NOTES=Home is out of the top menu. The page column is wider from 1400px so the remaining links have room.
+VERSION=2026.12.07.1
+UPDATED=2026-12-07
+NOTES=The earning section explains APH, accepted shares per hour, as the reading to raise. The scale runs from D, the lowest, to ZZ++, the highest.

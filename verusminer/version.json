@@ -1,7 +1,7 @@
 {
-  "version": "2026.12.06.5",
-  "updated": "2026-12-06",
-  "notes": "Home is out of the top menu. The page column is wider from 1400px so the remaining links have room.",
+  "version": "2026.12.07.1",
+  "updated": "2026-12-07",
+  "notes": "The earning section explains APH, accepted shares per hour, as the reading to raise. The scale runs from D, the lowest, to ZZ++, the highest.",
   "assets": {
     "ogImage": "https://pangz-lab.github.io/assets/img/verusminer/og-cover.png",
     "favicon": "https://pangz-lab.github.io/verusminer/favicon.ico",

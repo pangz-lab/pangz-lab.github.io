@@ -1851,6 +1851,56 @@ body.vm .vm-earn-pools .vm-earn-col span {
   font-weight: 600;
 }
 
+body.vm .vm-earn-aph {
+  margin-bottom: 22px;
+}
+
+body.vm .vm-earn-tiers {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+body.vm .vm-earn-tiers span {
+  min-width: 46px;
+  padding: 8px 10px;
+  border-radius: 999px;
+  background: #d5e2fb;
+  color: var(--vm-blue-deep);
+  font-weight: 800;
+  text-align: center;
+  letter-spacing: -0.02em;
+}
+
+body.vm .vm-earn-tier-track {
+  flex: 1;
+  min-width: 72px;
+  height: 14px;
+  padding: 0;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #eef1f6 0%, #9db7ef 55%, var(--vm-blue) 100%);
+}
+
+body.vm .vm-earn-tiers .is-low {
+  background: #eef1f6;
+  color: var(--vm-muted);
+}
+
+body.vm .vm-earn-tiers .is-top {
+  background: var(--vm-blue);
+  color: #fff;
+}
+
+body.vm .vm-earn-tier-ends {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 8px;
+  color: var(--vm-muted);
+  font-size: 13px;
+  font-weight: 700;
+}
+
 body.vm .vm-earn-race {
   display: flex;
   align-items: center;

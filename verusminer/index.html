@@ -16,7 +16,7 @@
     content="verus,verusminer,mining,phone mining,verusminer setting qr, qr setting verus miner,easy phone mining,quick mining,passive income,business for noobs,noob mining,verus mining,verus coin mining">
   <meta name="theme-color" content="#3165D4" />
   <!-- Site build version (see VERSION / version.json). Bump those files to force cache reset. -->
-  <meta name="verusminer-site-version" content="2026.12.06.5" />
+  <meta name="verusminer-site-version" content="2026.12.07.1" />
   <link rel="canonical" href="https://pangz-lab.github.io/verusminer/" />
 
   <!-- Open Graph / Facebook / Google link previews -->
@@ -76,7 +76,7 @@
   <!-- Template Main CSS File -->
   <link href="../assets/css/style.css" rel="stylesheet">
   <link href="../assets/css/centered-card-gallery.css" rel="stylesheet">
-  <link href="../assets/css/verusminer.css?v=2026.12.06.5" rel="stylesheet">
+  <link href="../assets/css/verusminer.css?v=2026.12.07.1" rel="stylesheet">
 
   <!-- =======================================================
   * Template Name: VerusMiner
@@ -496,6 +496,19 @@
           </div>
           <p class="vm-earn-same" data-i18n="earn.poolCap">The phone stayed the same. The reading changed.</p>
           <p data-i18n="earn.poolWhy">The pool builds that MH/s number from the shares it accepts. Each pool sets its own share difficulty and counts on its own clock. A pool that sits farther away can also miss some shares. When the accepted work changes, the MH/s number changes with it.</p>
+        </div>
+
+        <div class="vm-earn-card vm-earn-aph">
+          <h3 data-i18n="earn.aphT">APH tells you the earning</h3>
+          <p data-i18n="earn.aphD">APH is accepted shares per hour. VerusMiner counts the shares your pool accepts in one hour, with the setting you are using. Those shares are what the pool pays. Raise the APH. The MH/s number is a weaker guide.</p>
+          <p data-i18n="earn.aphAim">A high APH is the reading to strive for. The same phone and the same setting on another pool can be accepted less often each hour, and the tier drops.</p>
+          <div class="vm-earn-tiers" role="img" data-i18n-aria="earn.aphAria" aria-label="APH tiers from D, the lowest, up to ZZ++, the highest.">
+            <span class="is-low">D</span>
+            <span class="vm-earn-tier-track" aria-hidden="true"></span>
+            <span class="is-top">ZZ++</span>
+          </div>
+          <p class="vm-earn-tier-ends"><span data-i18n="earn.aphLow">Lowest</span><span data-i18n="earn.aphHigh">Highest</span></p>
+          <p class="vm-earn-cap" data-i18n="earn.aphScale">D is the lowest. ZZ++ is the highest. Higher on this scale means more accepted shares per hour on that pool and that setting.</p>
         </div>
 
         <div class="vm-earn-card vm-earn-chain">
@@ -1033,7 +1046,7 @@
   <!-- Template Main JS File -->
   <script src="../assets/js/main.js"></script>
   <script src="announcement.js?v=2026.12.05.7"></script>
-  <script src="i18n.js?v=2026.12.06.5"></script>
+  <script src="i18n.js?v=2026.12.07.1"></script>
   <script src="i18n-faq.js?v=2026.12.05.5"></script>
   <script>
     const screenWidth = $(document).width();

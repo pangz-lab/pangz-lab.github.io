@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+
+  <title>VerusMiner Desktop — Mine Verus on Windows, Fedora, and Ubuntu</title>
+  <meta name="title" content="VerusMiner Desktop — Mine Verus on Windows, Fedora, and Ubuntu" />
+  <meta name="description"
+    content="The same VerusMiner app, on a larger screen. Pools, live stats, and your miners, for Windows, Fedora, and Ubuntu." />
+  <meta name="keywords"
+    content="verus,verusminer,verusminer desktop,windows mining,fedora mining,ubuntu mining,linux mining,verus coin mining">
+  <meta name="theme-color" content="#3165D4" />
+  <meta name="verusminer-site-version" content="2026.12.06.5" />
+  <link rel="canonical" href="https://pangz-lab.github.io/verusminer-desktop/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="VerusMiner Desktop" />
+  <meta property="og:url" content="https://pangz-lab.github.io/verusminer-desktop/" />
+  <meta property="og:title" content="VerusMiner Desktop — Mine Verus on Windows, Fedora, and Ubuntu" />
+  <meta property="og:description"
+    content="The same VerusMiner app, on a larger screen. Pools, live stats, and your miners, for Windows, Fedora, and Ubuntu." />
+  <meta property="og:image" content="https://pangz-lab.github.io/assets/img/verusminer/og-cover.png" />
+  <meta property="og:image:secure_url" content="https://pangz-lab.github.io/assets/img/verusminer/og-cover.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="VerusMiner Desktop" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:url" content="https://pangz-lab.github.io/verusminer-desktop/" />
+  <meta name="twitter:title" content="VerusMiner Desktop — Mine Verus on Windows, Fedora, and Ubuntu" />
+  <meta name="twitter:description"
+    content="The same VerusMiner app, on a larger screen. Pools, live stats, and your miners, for Windows, Fedora, and Ubuntu." />
+  <meta name="twitter:image" content="https://pangz-lab.github.io/assets/img/verusminer/og-cover.png" />
+  <meta name="twitter:image:alt" content="VerusMiner Desktop" />
+
+  <link rel="icon" href="https://pangz-lab.github.io/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="https://pangz-lab.github.io/assets/img/verusminer/icons/icon-32.png" />
+  <link rel="icon" type="image/png" sizes="48x48" href="https://pangz-lab.github.io/assets/img/verusminer/icons/icon-48.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="https://pangz-lab.github.io/assets/img/verusminer/icons/icon-192.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="https://pangz-lab.github.io/assets/img/verusminer/icons/apple-touch-icon.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Open+Sans:wght@400;600;700&family=Noto+Sans+SC:wght@400;700&family=Noto+Sans+JP:wght@400;700&family=Noto+Sans+KR:wght@400;700&family=Noto+Sans+Devanagari:wght@400;700&display=swap"
+    rel="stylesheet">
+
+  <link href="../assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="../assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="../assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
+  <link href="../assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="../assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <link href="../assets/css/style.css" rel="stylesheet">
+  <link href="../assets/css/verusminer.css?v=2026.12.06.5" rel="stylesheet">
+
+  <!-- =======================================================
+  * Template Name: VerusMiner
+  * Updated: May 30 2023 with Bootstrap v5.3.0
+  * Template URL: https://bootstrapmade.com/free-bootstrap-app-landing-page-template/
+  * Author: BootstrapMade.com
+  * License: https://bootstrapmade.com/license/
+  ======================================================== -->
+</head>
+
+<body class="vm vm-desktop">
+  <header id="header" class="fixed-top">
+    <div class="container d-flex align-items-center justify-content-between">
+
+      <div class="logo">
+        <h1><a href="index.html"><img src="../assets/img/verusminer/main.png" class="img-fluid" alt="">VerusMiner <span class="vm-logo-sub">Desktop</span></a></h1>
+      </div>
+
+      <nav id="navbar" class="navbar">
+        <ul>
+          <li><a class="nav-link scrollto" href="#features"><span data-i18n="nav.features">Features</span></a></li>
+          <li>
+            <a class="nav-link scrollto nav-mvm" href="#monitoring">
+              <img src="../assets/img/verusminer/myverusminer-icon-mini.png" alt="" class="nav-mvm-icon" width="22" height="22">
+              <span data-i18n="nav.monitoring">MyVerusMiners</span>
+            </a>
+          </li>
+          <li><a class="nav-link scrollto" href="#community"><span data-i18n="nav.community">Community</span></a></li>
+          <li><a class="nav-link scrollto" href="#downloads"><span data-i18n="nav.downloads">Downloads</span></a></li>
+          <li><a class="nav-link" href="/verusminer/"><span data-i18n="nav.android">Android</span></a></li>
+          <li><a class="nav-link scrollto" href="#gallery"><span data-i18n="nav.gallery">Gallery</span></a></li>
+          <li><a class="nav-link scrollto" href="#faq"><span data-i18n="nav.faq">FAQ</span></a></li>
+          <li><a class="nav-link scrollto" href="#contact"><span data-i18n="nav.contact">Contact</span></a></li>
+          <li class="vm-lang-li">
+            <div class="vm-lang-menu">
+              <button type="button" class="vm-lang-btn" id="vmLangBtn" aria-haspopup="listbox" aria-expanded="false" data-i18n-aria="lang.label" aria-label="Language">
+                <i class="bx bx-globe" aria-hidden="true"></i>
+                <span id="vmLangCode">EN</span>
+              </button>
+              <ul class="vm-lang-list" id="vmLangList" role="listbox" hidden>
+                <li role="none"><button type="button" role="option" data-vm-lang="auto" data-i18n="lang.auto">Location</button></li>
+                <li role="none"><button type="button" role="option" data-vm-lang="en">English</button></li>
+                <li role="none"><button type="button" role="option" data-vm-lang="zh">中文</button></li>
+                <li role="none"><button type="button" role="option" data-vm-lang="ja">日本語</button></li>
+                <li role="none"><button type="button" role="option" data-vm-lang="ru">Русский</button></li>
+                <li role="none"><button type="button" role="option" data-vm-lang="hi">हिन्दी</button></li>
+                <li role="none"><button type="button" role="option" data-vm-lang="ko">한국어</button></li>
+                <li role="none"><button type="button" role="option" data-vm-lang="de">Deutsch</button></li>
+                <li role="none"><button type="button" role="option" data-vm-lang="fr">Français</button></li>
+              </ul>
+            </div>
+          </li>
+          <li><a class="getstarted scrollto" href="#downloads"><span data-i18n="nav.start">Get Started</span></a></li>
+        </ul>
+        <i class="bi bi-list mobile-nav-toggle"></i>
+      </nav>
+    </div>
+  </header>
+
+  <section id="hero" class="d-flex align-items-center">
+    <div class="container">
+      <div id="vmAnnounce" class="vm-announce alert alert-dismissible fade" role="status" hidden></div>
+
+      <div class="row align-items-center gy-4">
+        <div class="col-lg-6 order-2 order-lg-1" data-aos="fade-up">
+          <p class="vm-kicker" data-i18n="hero.kicker">Desktop mining for Verus</p>
+          <h1 data-i18n-html="hero.title">Mine <span>Verus</span> on your computer</h1>
+          <p class="vm-lead" data-i18n="hero.lead">The same VerusMiner app, on a larger screen. Pools, live stats, and your miners, for Windows, Fedora, and Ubuntu.</p>
+          <ul class="vm-os" aria-label="Windows, Fedora, Ubuntu">
+            <li>Windows</li>
+            <li>Fedora</li>
+            <li>Ubuntu</li>
+          </ul>
+          <div class="vm-hero-actions">
+            <a class="vm-btn vm-btn-primary" href="https://github.com/pangz-lab/verus_miner_desktop-release/raw/main/v0.1.0/verusminer-desktop-0.1.0-linux-x86_64.tar.gz">
+              <i class="bx bx-download"></i> <span data-i18n="hero.download">Download for Linux</span>
+            </a>
+            <a href="https://github.com/pangz-lab/verus_miner_desktop-release" target="_blank" rel="noopener" class="vm-btn vm-btn-ghost">
+              <i class="bx bxl-github"></i> <span data-i18n="hero.github">GitHub Releases</span>
+            </a>
+          </div>
+        </div>
+        <div class="col-lg-6 order-1 order-lg-2" data-aos="fade-up">
+          <div class="vm-stage">
+            <div class="vm-window">
+              <div class="vm-window-bar">
+                <i></i><i></i><i></i>
+                <strong>VerusMiner Desktop</strong>
+              </div>
+              <div class="vm-window-body">
+                <div class="vm-window-rail" aria-hidden="true">
+                  <i class="bx bx-home"></i>
+                  <i class="bx bx-chip"></i>
+                  <i class="bx bx-cog"></i>
+                </div>
+                <div class="vm-window-main">
+                  <img src="../assets/img/verusminer/icons/icon-192.png" width="64" height="64" alt="">
+                  <strong>VerusMiner</strong>
+                  <span data-i18n="hero.windowSub">Windows, Fedora, and Ubuntu</span>
+                </div>
+              </div>
+            </div>
+            <div class="vm-float vm-float-a">
+              <i class="bx bx-chip"></i>
+              <div>
+                <strong data-i18n="hero.live">Live mining</strong>
+                <span data-i18n="hero.liveSub">Hashrate and accepts</span>
+              </div>
+            </div>
+            <div class="vm-float vm-float-b">
+              <i class="bx bx-slider"></i>
+              <div>
+                <strong data-i18n="hero.care">Device care</strong>
+                <span data-i18n="hero.careSub">The same care controls, on a desktop window</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main id="main">
+
+    <section id="features" class="features">
+      <div class="container">
+        <div class="section-title">
+          <h2 data-i18n="features.title">App Features</h2>
+          <p data-i18n-html="features.lead">Mine Verus on a computer with VerusMiner Desktop.<br>The app uses <a href="https://verus.io/">Verus technology</a> on Windows, Fedora, and Ubuntu.</p>
+          <p data-i18n="features.lead2">Setup stays on one screen. Pools, your wallet, and the miner are in the same window.</p>
+        </div>
+
+        <div class="vm-feature-grid">
+          <article class="vm-tile" data-aos="fade-up">
+            <span class="vm-ico vm-ico-blue"><i class="bx bx-network-chart"></i></span>
+            <h3 data-i18n="f1.t">Popular mining pools</h3>
+            <p data-i18n="f1.d">A collection of popular mining pools that you can choose from, ready to receive connections any time.</p>
+          </article>
+          <article class="vm-tile" data-aos="fade-up" data-aos-delay="50">
+            <span class="vm-ico vm-ico-teal"><i class="bx bx-broadcast"></i></span>
+            <h3 data-i18n="f2.t">Remote status monitoring</h3>
+            <p data-i18n="f2.d">Watch your miners from one seat. MyVerusMiners shows computers and phones that have online monitoring turned on.</p>
+          </article>
+          <article class="vm-tile" data-aos="fade-up" data-aos-delay="100">
+            <span class="vm-ico vm-ico-orange"><i class="bx bx-slider"></i></span>
+            <h3 data-i18n="f3.t">Care controls on the desktop window</h3>
+            <p data-i18n="f3.d">The same care controls as the phone app, shown on the desktop window.</p>
+          </article>
+          <article class="vm-tile" data-aos="fade-up" data-aos-delay="150">
+            <span class="vm-ico vm-ico-pink"><i class="bx bx-qr-scan"></i></span>
+            <h3 data-i18n="f4.t">Shareable setting</h3>
+            <p data-i18n="f4.d">Share a QR code of your miner setup. A phone or another computer scans it and picks up the same configuration.</p>
+          </article>
+          <article class="vm-tile" data-aos="fade-up" data-aos-delay="200">
+            <span class="vm-ico vm-ico-green"><i class="bx bx-pie-chart"></i></span>
+            <h3 data-i18n="f5.t">History and health</h3>
+            <p data-i18n="f5.d">Turn on history and charts when you want a clear view of how the computer has been mining.</p>
+          </article>
+          <article class="vm-tile" data-aos="fade-up">
+            <span class="vm-ico vm-ico-slate"><i class="bx bx-customize"></i></span>
+            <h3 data-i18n="f6.t">Customization</h3>
+            <p data-i18n="f6.d">Common settings are already filled in. When you need something else, you can change them yourself.</p>
+          </article>
+          <article class="vm-tile" data-aos="fade-up" data-aos-delay="50">
+            <span class="vm-ico vm-ico-blue"><i class="bx bx-package"></i></span>
+            <h3 data-i18n="f7.t">Linux archive, Windows next</h3>
+            <p data-i18n="f7.d">Fedora and Ubuntu use the Linux archive. Windows is supported, and its package will be published in the same release.</p>
+          </article>
+          <article class="vm-tile" data-aos="fade-up" data-aos-delay="100">
+            <span class="vm-ico vm-ico-indigo"><i class="bx bx-server"></i></span>
+            <h3 data-i18n="f8.t">Your own mining pools</h3>
+            <p data-i18n="f8.d">Add a private or community stratum host and port, save it once, and use it like the built-in pool list.</p>
+          </article>
+          <article class="vm-tile" data-aos="fade-up" data-aos-delay="150">
+            <span class="vm-ico vm-ico-amber"><i class="bx bx-palette"></i></span>
+            <h3 data-i18n="f9.t">Themes that fit your style</h3>
+            <p data-i18n="f9.d">Switch looks when you want a calmer screen overnight or something brighter by day.</p>
+          </article>
+          <article class="vm-tile" data-aos="fade-up" data-aos-delay="200">
+            <span class="vm-ico vm-ico-teal"><i class="bx bx-globe"></i></span>
+            <h3 data-i18n="f10.t">Multi-language support</h3>
+            <p data-i18n="f10.d">Menus and messages follow the language you are comfortable with, so setup stays clear.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="monitoring">
+      <div class="container">
+        <div class="row align-items-center gy-4">
+          <div class="col-lg-5 vm-section-copy">
+            <p class="vm-kicker" data-i18n="mon.kicker">MyVerusMiners</p>
+            <h2 data-i18n="mon.title">The monitoring page for your miners</h2>
+            <p class="vm-free"><i class="bx bx-badge-check"></i> <span data-i18n="mon.badge">Free, and free forever</span></p>
+            <p data-i18n="mon.lead">MyVerusMiners is a web page that shows your VerusMiner computers and phones. Open it in a browser and check on your miners while you are somewhere else.</p>
+            <p data-i18n="mon.free">Using it costs nothing. It is free today, and it will stay free. Watching your miners is not a paid feature and is not planned to become one.</p>
+            <ul class="vm-points">
+              <li><i class="bx bx-desktop"></i> <span data-i18n="mon.b1">Turn on online monitoring in VerusMiner Desktop. The computer then posts its mining status so the page can show it.</span></li>
+              <li><i class="bx bx-world"></i> <span data-i18n="mon.b2">Open the page from any browser, on this computer or another one, wherever you have internet.</span></li>
+              <li><i class="bx bx-home-alt"></i> <span data-i18n="mon.b3">This is the online monitor for the miners you turn on.</span></li>
+            </ul>
+            <a class="vm-btn vm-btn-primary" href="https://pangz-lab.github.io/link?s=myverusminers.web" target="_blank" rel="noopener">
+              <i class="bx bx-link-external"></i> <span data-i18n="mon.open">Open MyVerusMiners</span>
+            </a>
+          </div>
+          <div class="col-lg-7">
+            <div class="vm-browser">
+              <div class="vm-browser-bar">
+                <span class="vm-dot"></span>
+                <span class="vm-dot"></span>
+                <span class="vm-dot"></span>
+                <div class="vm-browser-url">my-verusminers.pangz.space</div>
+              </div>
+              <iframe
+                src="https://my-verusminers.pangz.space/"
+                title="MyVerusMiners monitoring page"
+                data-i18n-title="mon.frameTitle"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+            <p class="vm-frame-caption" data-i18n="mon.caption">The live MyVerusMiners page, shown here. It is free to open, and it will remain free.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="community">
+      <div class="container">
+        <div class="vm-section-copy" style="max-width: 760px; margin-bottom: 28px;">
+          <p class="vm-kicker" data-i18n="com.kicker">With the community</p>
+          <h2 data-i18n="com.title">VerusMiner on a computer</h2>
+          <p data-i18n="com.lead">VerusMiner has been part of the Verus community. The desktop app is that miner on a larger screen, for Windows, Fedora, and Ubuntu.</p>
+        </div>
+        <div class="vm-story">
+          <article>
+            <span class="vm-ico vm-ico-blue"><i class="bx bx-desktop"></i></span>
+            <h3 data-i18n="c1.t">The same miner, a larger window</h3>
+            <p data-i18n="c1.d">Pools, live stats, and your settings stay in one window, with a side navigation rail and more room than the phone screen.</p>
+          </article>
+          <article>
+            <span class="vm-ico vm-ico-green"><i class="bx bx-group"></i></span>
+            <h3 data-i18n="c2.t">Part of the Verus community</h3>
+            <p data-i18n="c2.d">VerusMiner stays with the people who mine Verus. The desktop app is the computer version of that same app.</p>
+          </article>
+          <article>
+            <span class="vm-ico vm-ico-teal"><i class="bx bx-package"></i></span>
+            <h3 data-i18n="c3.t">Windows, Fedora, and Ubuntu</h3>
+            <p data-i18n="c3.d">The published file is a Linux archive for 64-bit x86 computers. Fedora and Ubuntu use that archive. Windows is supported, and its package will be added to the same release.</p>
+          </article>
+          <article>
+            <span class="vm-ico vm-ico-orange"><i class="bx bx-chip"></i></span>
+            <h3 data-i18n="c4.t">A normal desktop program</h3>
+            <p data-i18n="c4.d">VerusMiner Desktop is a normal desktop program that uses the computer’s CPU to mine Verus.</p>
+          </article>
+          <article>
+            <span class="vm-ico vm-ico-indigo"><i class="bx bx-heart"></i></span>
+            <h3 data-i18n="c5.t">It does not trash other miners</h3>
+            <p data-i18n="c5.d">Other miners and other mining apps are part of the same Verus community. VerusMiner does not run them down. People can mine in more than one way.</p>
+          </article>
+          <article>
+            <span class="vm-ico vm-ico-amber"><i class="bx bx-bulb"></i></span>
+            <h3 data-i18n="c6.t">For the vision and the enthusiasm</h3>
+            <p data-i18n="c6.d">The aim is to support the vision of the Verus community and the enthusiasm people bring to it. A computer is another way to take part.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="downloads" class="downloads section-bg">
+      <div class="container" data-aos="fade-up">
+        <div class="section-title">
+          <h2 data-i18n="dl.title">Downloads</h2>
+          <p data-i18n="dl.lead">Fedora and Ubuntu use one Linux archive. Windows is supported, and its package will be added to the same release.</p>
+        </div>
+
+        <div class="accordion-list" id="downloadSteps">
+          <ul>
+            <li data-aos="fade-up">
+              <a data-bs-toggle="collapse" data-bs-target="#dl-step-1" aria-expanded="true">
+                <i class="bx bx-chevron-down icon-show"></i>
+                <p class="h2" data-i18n="dl.linuxTitle">1. Linux for Fedora and Ubuntu</p>
+                <i class="bx bx-chevron-up icon-close"></i>
+              </a>
+              <div id="dl-step-1" class="collapse show" data-bs-parent="#downloadSteps">
+                <div class="vm-acc-body">
+                  <p data-i18n="dl.linuxBody">Version 0.1.0 is a 64-bit x86 archive. Fedora and Ubuntu both use this file. It is not a separate .deb or .rpm package.</p>
+                  <a class="vm-btn vm-btn-primary" href="https://github.com/pangz-lab/verus_miner_desktop-release/raw/main/v0.1.0/verusminer-desktop-0.1.0-linux-x86_64.tar.gz">
+                    <i class="bx bx-download"></i> <span data-i18n="dl.linuxBtn">Download Linux archive</span>
+                  </a>
+                  <p><span data-i18n="dl.shaLabel">SHA1</span></p>
+                  <code class="vm-sha">239afb21fd0ff8ef49fb22e4baf2aad7259d0b11</code>
+                  <p>verusminer-desktop-0.1.0-linux-x86_64.tar.gz</p>
+                </div>
+              </div>
+            </li>
+            <li data-aos="fade-up">
+              <a data-bs-toggle="collapse" class="collapsed" data-bs-target="#dl-step-2" aria-expanded="false">
+                <i class="bx bx-chevron-down icon-show"></i>
+                <p class="h2" data-i18n="dl.checkTitle">2. Check the file</p>
+                <i class="bx bx-chevron-up icon-close"></i>
+              </a>
+              <div id="dl-step-2" class="collapse" data-bs-parent="#downloadSteps">
+                <div class="vm-acc-body">
+                  <p data-i18n="dl.checkBody">After the download, compare the SHA1. The published checksum is below.</p>
+                  <code class="vm-sha">239afb21fd0ff8ef49fb22e4baf2aad7259d0b11</code>
+                  <pre class="vm-code">sha1sum verusminer-desktop-0.1.0-linux-x86_64.tar.gz</pre>
+                </div>
+              </div>
+            </li>
+            <li data-aos="fade-up">
+              <a data-bs-toggle="collapse" class="collapsed" data-bs-target="#dl-step-3" aria-expanded="false">
+                <i class="bx bx-chevron-down icon-show"></i>
+                <p class="h2" data-i18n="dl.runTitle">3. Extract and run</p>
+                <i class="bx bx-chevron-up icon-close"></i>
+              </a>
+              <div id="dl-step-3" class="collapse" data-bs-parent="#downloadSteps">
+                <div class="vm-acc-body">
+                  <p data-i18n="dl.runBody">Open a terminal in the folder where you saved the archive, then run these commands.</p>
+                  <pre class="vm-code">tar -xzf verusminer-desktop-0.1.0-linux-x86_64.tar.gz
+cd verusminer-desktop-0.1.0-linux-x86_64
+./verus_miner_desktop</pre>
+                </div>
+              </div>
+            </li>
+            <li data-aos="fade-up">
+              <a data-bs-toggle="collapse" class="collapsed" data-bs-target="#dl-step-4" aria-expanded="false">
+                <i class="bx bx-chevron-down icon-show"></i>
+                <p class="h2" data-i18n="dl.winTitle">4. Windows</p>
+                <i class="bx bx-chevron-up icon-close"></i>
+              </a>
+              <div id="dl-step-4" class="collapse" data-bs-parent="#downloadSteps">
+                <div class="vm-acc-body">
+                  <p class="vm-win-note" data-i18n="dl.winBody">Windows is supported. The Windows package will be added to the same GitHub release. There is no Windows file to download yet.</p>
+                </div>
+              </div>
+            </li>
+            <li data-aos="fade-up">
+              <a data-bs-toggle="collapse" class="collapsed" data-bs-target="#dl-step-5" aria-expanded="false">
+                <i class="bx bx-chevron-down icon-show"></i>
+                <p class="h2" data-i18n="dl.cfgTitle">5. Configure the miner</p>
+                <i class="bx bx-chevron-up icon-close"></i>
+              </a>
+              <div id="dl-step-5" class="collapse" data-bs-parent="#downloadSteps">
+                <div class="vm-acc-body">
+                  <ol>
+                    <li data-i18n="dl.cfg1">Open VerusMiner Desktop.</li>
+                    <li data-i18n-html="dl.cfg2">Use your own Verus wallet address from the wallet at <a href="https://verus.io/wallet" target="_blank" rel="noopener">verus.io/wallet</a>. The pool pays that address.</li>
+                    <li data-i18n="dl.cfg3">Pick a pool, or add your own stratum host and port.</li>
+                    <li data-i18n="dl.cfg4">To copy a setup, scan a settings QR from a phone or another computer. VerusMiner Desktop can also show a QR of its own settings.</li>
+                  </ol>
+                </div>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="gallery">
+      <div class="container" data-aos="fade-up">
+        <div class="section-title">
+          <h2 data-i18n="gal.title">Gallery</h2>
+          <p data-i18n="gal.lead">The desktop window is wider than the phone screen and uses a side navigation rail. Screenshots of the running app will be added. The panels below show the window layout.</p>
+        </div>
+        <div class="vm-gallery-grid" aria-label="VerusMiner Desktop window layout" data-i18n-aria="gal.aria">
+          <article class="vm-window">
+            <div class="vm-window-bar"><i></i><i></i><i></i><strong>VerusMiner Desktop</strong></div>
+            <div class="vm-window-body">
+              <div class="vm-window-rail" aria-hidden="true"><i class="bx bx-chip"></i></div>
+              <div class="vm-window-main">
+                <strong data-i18n="gal.w1">Mining</strong>
+                <span data-i18n="gal.w1s">Hashrate on a wide window</span>
+              </div>
+            </div>
+          </article>
+          <article class="vm-window">
+            <div class="vm-window-bar"><i></i><i></i><i></i><strong>VerusMiner Desktop</strong></div>
+            <div class="vm-window-body">
+              <div class="vm-window-rail" aria-hidden="true"><i class="bx bx-server"></i></div>
+              <div class="vm-window-main">
+                <strong data-i18n="gal.w2">Pools</strong>
+                <span data-i18n="gal.w2s">Built-in pools and your own</span>
+              </div>
+            </div>
+          </article>
+          <article class="vm-window">
+            <div class="vm-window-bar"><i></i><i></i><i></i><strong>VerusMiner Desktop</strong></div>
+            <div class="vm-window-body">
+              <div class="vm-window-rail" aria-hidden="true"><i class="bx bx-broadcast"></i></div>
+              <div class="vm-window-main">
+                <strong data-i18n="gal.w3">Monitoring</strong>
+                <span data-i18n="gal.w3s">Status for the computers you turn on</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="faq section-bg">
+      <div class="container" data-aos="fade-up">
+        <div class="section-title">
+          <h2 data-i18n="faq.title">Frequently Asked Questions</h2>
+        </div>
+        <div class="accordion-list">
+          <ul id="faqListContainer"></ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="container" data-aos="fade-up">
+        <div class="section-title">
+          <h2 data-i18n="ct.title">Contact</h2>
+          <p data-i18n="ct.lead">Join the official Discord group for updates and support with VerusMiner Desktop. You can also send an email.</p>
+        </div>
+        <div class="vm-contact-grid">
+          <div class="vm-contact-card">
+            <span class="vm-contact-ico" aria-hidden="true"><i class="bx bxl-discord"></i></span>
+            <h4 data-i18n="ct.discord">Discord</h4>
+            <p>
+              <a href="https://pangz-lab.github.io/link?s=verusbox.discord" target="_blank" rel="noopener" data-i18n="ct.join">Join the chat!</a>
+            </p>
+          </div>
+          <div class="vm-contact-card">
+            <span class="vm-contact-ico" aria-hidden="true" title="X">
+              <svg viewBox="0 0 24 24" fill="currentColor" role="img" focusable="false" aria-label="X">
+                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.73-8.835L1.254 2.25H8.08l4.253 5.622L18.244 2.25zm-1.161 17.52h1.833L7.084 4.126H5.117L17.083 19.77z"/>
+              </svg>
+            </span>
+            <h4>X</h4>
+            <p>
+              <a href="https://pangz-lab.github.io/link?s=verusminer.community.x" target="_blank" rel="noopener" data-i18n="ct.xJoin">Join VerusMiner Community on X</a><br>
+              <a href="https://pangz-lab.github.io/link?s=pangz.sns.x" target="_blank" rel="noopener" data-i18n="ct.xDm">Send a DM on X!</a>
+            </p>
+          </div>
+          <div class="vm-contact-card">
+            <span class="vm-contact-ico" aria-hidden="true"><i class="bx bx-envelope"></i></span>
+            <h4 data-i18n="ct.email">Email</h4>
+            <p>verusminer.app@gmail.com<br>pangz.lab@gmail.com</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer id="footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-3 col-md-6 footer-contact">
+            <h3>VerusMiner Desktop</h3>
+            <p>
+              <strong data-i18n="ft.email">Email:</strong> verusminer.app@gmail.com<br>
+            </p>
+          </div>
+          <div class="col-lg-3 col-md-6 footer-links">
+            <h4 data-i18n="ft.useful">Useful Links</h4>
+            <ul>
+              <li><i class="bx bx-chevron-right"></i> <a href="#hero"><span data-i18n="nav.home">Home</span></a></li>
+              <li><i class="bx bx-chevron-right"></i> <a href="#features"><span data-i18n="nav.features">Features</span></a></li>
+              <li><i class="bx bx-chevron-right"></i> <a href="#monitoring"><span data-i18n="nav.monitoring">MyVerusMiners</span></a></li>
+              <li><i class="bx bx-chevron-right"></i> <a href="#downloads"><span data-i18n="nav.downloads">Downloads</span></a></li>
+              <li><i class="bx bx-chevron-right"></i> <a href="/verusminer/"><span data-i18n="nav.android">Android</span></a></li>
+              <li><i class="bx bx-chevron-right"></i> <a href="#gallery"><span data-i18n="nav.gallery">Gallery</span></a></li>
+              <li><i class="bx bx-chevron-right"></i> <a href="#faq"><span data-i18n="nav.faq">FAQ</span></a></li>
+            </ul>
+          </div>
+          <div class="col-lg-3 col-md-6 footer-links">
+            <h4 data-i18n="ft.verus">The Verus Coin Project</h4>
+            <ul>
+              <li><i class="bx bx-chevron-right"></i> <a target="_blank" rel="noopener" href="https://verus.io/"><span data-i18n="ft.website">Official Website</span></a></li>
+              <li><i class="bx bx-chevron-right"></i> <a target="_blank" rel="noopener" href="https://verus.io/foundations"><span data-i18n="ft.foundations">Foundations</span></a></li>
+              <li><i class="bx bx-chevron-right"></i> <a target="_blank" rel="noopener" href="https://verus.io/papers"><span data-i18n="ft.vision">Vision Paper</span></a></li>
+              <li><i class="bx bx-chevron-right"></i> <a target="_blank" rel="noopener" href="https://insight.verus.io/"><span data-i18n="ft.explorer">Explorer</span></a></li>
+              <li><i class="bx bx-chevron-right"></i> <a target="_blank" rel="noopener" href="https://verus.io/exchanges"><span data-i18n="ft.exchanges">Exchanges</span></a></li>
+            </ul>
+          </div>
+          <div class="col-lg-3 col-md-6 footer-links">
+            <h4 data-i18n="ft.social">Our Social Networks</h4>
+            <p data-i18n="ft.socialLead">Please join, like, follow and subscribe!</p>
+            <div class="social-links mt-3">
+              <a href="https://pangz-lab.github.io/link?s=verusminer.community.x" class="x-social" target="_blank" rel="noopener" aria-label="VerusMiner Community on X" title="VerusMiner Community on X">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true" focusable="false">
+                  <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.73-8.835L1.254 2.25H8.08l4.253 5.622L18.244 2.25zm-1.161 17.52h1.833L7.084 4.126H5.117L17.083 19.77z"/>
+                </svg>
+              </a>
+              <a href="https://pangz-lab.github.io/link?s=pangz.sns.yt" class="youtube" target="_blank" rel="noopener"><i class="bx bxl-youtube"></i></a>
+              <a href="https://pangz-lab.github.io/link?s=verusbox.discord" class="discord" target="_blank" rel="noopener"><i class="bx bi-discord"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container py-4">
+      <div class="copyright">
+        <span data-i18n-html="ft.copy">&copy; Copyright <strong><span>VerusMiner</span></strong>. All Rights Reserved</span>
+      </div>
+      <div class="credits">
+        <!-- All the links in the footer should remain intact. -->
+        <!-- You can delete the links only if you purchased the pro version. -->
+        <!-- Licensing information: https://bootstrapmade.com/license/ -->
+        <!-- Purchase the pro version with working PHP/AJAX contact form: https://bootstrapmade.com/free-bootstrap-app-landing-page-template/ -->
+        <span data-i18n="ft.designed">Designed by: Pangz Lab</span>
+      </div>
+    </div>
+  </footer>
+
+  <a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <script src="../assets/vendor/aos/aos.js"></script>
+  <script src="../assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="../assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="../assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="../assets/js/main.js"></script>
+  <script src="announcement.js?v=2026.12.06.5"></script>
+  <script src="i18n-faq.js?v=2026.12.06.5"></script>
+  <script src="i18n.js?v=2026.12.06.5"></script>
+  <script>
+    function renderAnnouncement(data) {
+      var slot = document.getElementById("vmAnnounce");
+      if (!slot || !data || data.enabled === false) return;
+      if (!data.title && !data.text) return;
+      slot.replaceChildren();
+      if (data.mark) {
+        var mark = document.createElement("span");
+        mark.className = "vm-announce-mark";
+        mark.setAttribute("aria-hidden", "true");
+        mark.textContent = data.mark;
+        slot.appendChild(mark);
+      }
+      var copy = document.createElement("div");
+      copy.className = "vm-announce-copy";
+      if (data.title) {
+        var title = document.createElement("strong");
+        title.textContent = data.title;
+        copy.appendChild(title);
+      }
+      if (data.text) {
+        var text = document.createElement("span");
+        text.textContent = data.text;
+        copy.appendChild(text);
+      }
+      if (data.linkText && data.linkHref) {
+        var link = document.createElement("a");
+        link.href = data.linkHref;
+        link.target = "_blank";
+        link.rel = "noreferrer noopener";
+        link.textContent = data.linkText;
+        copy.appendChild(link);
+      }
+      slot.appendChild(copy);
+      var close = document.createElement("button");
+      close.type = "button";
+      close.className = "btn-close";
+      close.setAttribute("data-bs-dismiss", "alert");
+      var closeLabel = (window.VM_T && window.VM_T("announce.close")) || "Close";
+      close.setAttribute("aria-label", closeLabel);
+      slot.appendChild(close);
+      slot.hidden = false;
+      slot.classList.add("show");
+    }
+
+    function vmRefreshAnnouncement() {
+      var base = window.VM_ANNOUNCEMENT || {};
+      var data = {
+        enabled: base.enabled,
+        mark: base.mark,
+        title: base.title,
+        text: base.text,
+        linkText: base.linkText,
+        linkHref: base.linkHref
+      };
+      var lang = window.VM_LANG || "en";
+      if (lang !== "en" && window.VM_I18N && window.VM_I18N[lang]) {
+        var pack = window.VM_I18N[lang];
+        if (pack["announce.title"]) data.title = pack["announce.title"];
+        if (pack["announce.text"]) data.text = pack["announce.text"];
+        if (pack["announce.link"]) data.linkText = pack["announce.link"];
+      }
+      renderAnnouncement(data);
+    }
+    window.vmRefreshAnnouncement = vmRefreshAnnouncement;
+
+    window.VM_RENDER_FAQ = function (items) {
+      var list = document.getElementById("faqListContainer");
+      if (!list) return;
+      list.replaceChildren();
+      (items || []).forEach(function (item, index) {
+        var n = String(index + 1);
+        var li = document.createElement("li");
+        li.id = "faq-" + n;
+        var icon = document.createElement("i");
+        icon.className = "bx bx-help-circle icon-help";
+        var link = document.createElement("a");
+        link.setAttribute("data-bs-toggle", "collapse");
+        link.setAttribute("data-bs-target", "#faq-panel-" + n);
+        link.className = "collapsed";
+        link.appendChild(document.createTextNode(n + " "));
+        var q = document.createElement("span");
+        q.textContent = item.q || "";
+        link.appendChild(q);
+        var show = document.createElement("i");
+        show.className = "bx bx-chevron-down icon-show";
+        var hide = document.createElement("i");
+        hide.className = "bx bx-chevron-up icon-close";
+        link.appendChild(show);
+        link.appendChild(hide);
+        var panel = document.createElement("div");
+        panel.id = "faq-panel-" + n;
+        panel.className = "collapse";
+        panel.setAttribute("data-bs-parent", "#faqListContainer");
+        var body = document.createElement("div");
+        body.className = "vm-acc-body";
+        body.innerHTML = item.a || "";
+        panel.appendChild(body);
+        li.appendChild(icon);
+        li.appendChild(link);
+        li.appendChild(panel);
+        list.appendChild(li);
+      });
+    };
+
+    if (window.VM_DETECT_LANG) window.VM_DETECT_LANG();
+  </script>
+</body>
+
+</html>

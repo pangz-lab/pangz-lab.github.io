@@ -1,0 +1,21 @@
+{
+  "version": "2026.12.06.5",
+  "updated": "2026-12-06",
+  "appVersion": "0.1.0",
+  "notes": "First VerusMiner Desktop page. Linux x86_64 archive 0.1.0 with SHA1. Windows is named and has no file yet. Fedora and Ubuntu share that archive.",
+  "assets": {
+    "ogImage": "https://pangz-lab.github.io/assets/img/verusminer/og-cover.png",
+    "favicon": "https://pangz-lab.github.io/favicon.ico"
+  },
+  "download": {
+    "linux": "https://github.com/pangz-lab/verus_miner_desktop-release/raw/main/v0.1.0/verusminer-desktop-0.1.0-linux-x86_64.tar.gz",
+    "file": "verusminer-desktop-0.1.0-linux-x86_64.tar.gz",
+    "sha1": "239afb21fd0ff8ef49fb22e4baf2aad7259d0b11",
+    "repo": "https://github.com/pangz-lab/verus_miner_desktop-release"
+  },
+  "shortLinks": {
+    "myverusminers": "https://pangz-lab.github.io/link?s=myverusminers.web",
+    "communityX": "https://pangz-lab.github.io/link?s=verusminer.community.x",
+    "profileX": "https://pangz-lab.github.io/link?s=pangz.sns.x"
+  }
+}

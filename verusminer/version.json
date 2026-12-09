@@ -1,7 +1,7 @@
 {
-  "version": "2026.12.07.1",
-  "updated": "2026-12-07",
-  "notes": "The earning section explains APH, accepted shares per hour, as the reading to raise. The scale runs from D, the lowest, to ZZ++, the highest.",
+  "version": "2026.12.09.1",
+  "updated": "2026-12-09",
+  "notes": "The earning section says some pools accept a requested share difficulty, and that this choice stays small when many miners share one pool.",
   "assets": {
     "ogImage": "https://pangz-lab.github.io/assets/img/verusminer/og-cover.png",
     "favicon": "https://pangz-lab.github.io/verusminer/favicon.ico",

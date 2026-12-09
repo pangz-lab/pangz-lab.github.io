@@ -1901,6 +1901,37 @@ body.vm .vm-earn-tier-ends {
   font-weight: 700;
 }
 
+body.vm .vm-earn-crowd {
+  display: flex;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+body.vm .vm-earn-crowd .is-you,
+body.vm .vm-earn-crowd .is-all {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 72px;
+  padding: 10px 12px;
+  border-radius: 14px;
+  text-align: center;
+  font-weight: 800;
+  line-height: 1.25;
+}
+
+body.vm .vm-earn-crowd .is-you {
+  flex: 0 0 132px;
+  background: #eef1f6;
+  color: var(--vm-muted);
+}
+
+body.vm .vm-earn-crowd .is-all {
+  flex: 1;
+  background: var(--vm-blue);
+  color: #fff;
+}
+
 body.vm .vm-earn-race {
   display: flex;
   align-items: center;
@@ -1963,6 +1994,19 @@ body.vm .vm-earn-gate span {
   body.vm .vm-earn-race {
     flex-direction: column;
     align-items: stretch;
+  }
+
+  body.vm .vm-earn-crowd {
+    flex-direction: column;
+  }
+
+  body.vm .vm-earn-crowd .is-you {
+    flex: none;
+    min-height: 48px;
+  }
+
+  body.vm .vm-earn-crowd .is-all {
+    min-height: 84px;
   }
 
   body.vm .vm-earn-belief {

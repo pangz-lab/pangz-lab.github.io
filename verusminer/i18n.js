@@ -475,9 +475,9 @@
     "ft.copy": "&copy; 版权所有 <strong><span>VerusMiner</span></strong>。保留所有权利",
     "ft.designed": "设计来自",
     "announce.close": "关闭",
-    "announce.title": "正在发布 VerusMiner v6.2.0",
-    "announce.text": "正在集成全新改进的 “VerusHash v2.3”，以提升挖矿安全性并加强链的防护。",
-    "announce.link": "在 X 上加入社区"
+    "announce.title": "发布 VerusMiner v6.3.0",
+    "announce.text": "新增对一些矿池的支持 + 新功能和细微的UI改进",
+    "announce.link": "加入 X 社区"
   };
 
   UI.ja = {
@@ -694,9 +694,9 @@
     "ft.copy": "&copy; Copyright <strong><span>VerusMiner</span></strong>. All Rights Reserved",
     "ft.designed": "デザイン：",
     "announce.close": "閉じる",
-    "announce.title": "VerusMiner v6.2.0 をリリースします",
-    "announce.text": "新しく改良された「VerusHash v2.3」を統合し、採掘の安全性とチェーンの強化を高めます。",
-    "announce.link": "X のコミュニティに参加"
+    "announce.title": "VerusMiner v6.3.0のリリース",
+    "announce.text": "一部のマイニングプールへのサポート追加 + 新機能とUIの小規模な改善",
+    "announce.link": "Xのコミュニティに参加する"
   };
 
   UI.ru = {
@@ -913,9 +913,9 @@
     "ft.copy": "&copy; Copyright <strong><span>VerusMiner</span></strong>. Все права защищены",
     "ft.designed": "Дизайн:",
     "announce.close": "Закрыть",
-    "announce.title": "Выпускаем VerusMiner v6.2.0",
-    "announce.text": "Добавляем новый улучшенный VerusHash v2.3: выше безопасность майнинга и устойчивость сети.",
-    "announce.link": "Сообщество в X"
+    "announce.title": "Выпуск VerusMiner v6.3.0",
+    "announce.text": "Добавлена поддержка некоторых майнинг-пулов + новые функции и незначительные улучшения пользовательского интерфейса",
+    "announce.link": "Присоединяйтесь к сообществу в X"
   };
 
   UI.hi = {
@@ -1132,9 +1132,9 @@
     "ft.copy": "&copy; कॉपीराइट <strong><span>VerusMiner</span></strong>. सर्वाधिकार सुरक्षित",
     "ft.designed": "डिज़ाइन:",
     "announce.close": "बंद करें",
-    "announce.title": "VerusMiner v6.2.0 जारी हो रहा है",
-    "announce.text": "नया और बेहतर 'VerusHash v2.3' जोड़ा जा रहा है, जिससे माइनिंग सुरक्षा बढ़ती है और चेन मजबूत होती है।",
-    "announce.link": "X पर समुदाय से जुड़ें"
+    "announce.title": "VerusMiner v6.3.0 रिलीज़ किया जा रहा है",
+    "announce.text": "कुछ माइनिंग पूल के लिए सपोर्ट जोड़ा गया + नई सुविधाएँ और UI में मामूली सुधार किए गए",
+    "announce.link": "X पर कम्युनिटी में शामिल हों"
   };
 
   UI.ko = {
@@ -1351,9 +1351,9 @@
     "ft.copy": "&copy; Copyright <strong><span>VerusMiner</span></strong>. All Rights Reserved",
     "ft.designed": "디자인:",
     "announce.close": "닫기",
-    "announce.title": "VerusMiner v6.2.0을 출시합니다",
-    "announce.text": "새롭고 개선된 'VerusHash v2.3'을 통합하여 채굴 보안과 체인 강화를 높입니다.",
-    "announce.link": "X에서 커뮤니티에 참여"
+    "announce.title": "VerusMiner v6.3.0 출시",
+    "announce.text": "일부 마이닝 풀에 대한 지원 추가 + 새로운 기능 및 UI의 사소한 개선 사항",
+    "announce.link": "X 커뮤니티에 가입하세요"
   };
 
   UI.de = {
@@ -1570,9 +1570,9 @@
     "ft.copy": "&copy; Copyright <strong><span>VerusMiner</span></strong>. Alle Rechte vorbehalten",
     "ft.designed": "Gestaltet von",
     "announce.close": "Schließen",
-    "announce.title": "VerusMiner v6.2.0 wird veröffentlicht",
-    "announce.text": "Die neue, verbesserte „VerusHash v2.3“ wird integriert und sorgt für mehr Mining-Sicherheit und eine stärkere Chain.",
-    "announce.link": "Gemeinschaft auf X"
+    "announce.title": "Veröffentlichung von VerusMiner v6.3.0",
+    "announce.text": "Unterstützung für einige Mining-Pools hinzugefügt + neue Funktionen und kleinere Verbesserungen der Benutzeroberfläche",
+    "announce.link": "Treten Sie der Community auf X bei"
   };
 
   UI.fr = {
@@ -1789,9 +1789,9 @@
     "ft.copy": "&copy; Copyright <strong><span>VerusMiner</span></strong>. Tous droits réservés",
     "ft.designed": "Conçu par",
     "announce.close": "Fermer",
-    "announce.title": "Publication de VerusMiner v6.2.0",
-    "announce.text": "Intégration du nouveau VerusHash v2.3 amélioré, pour une meilleure sécurité du minage et un renforcement de la chaîne.",
-    "announce.link": "Rejoindre la communauté sur X"
+    "announce.title": "Publication de VerusMiner v6.3.0",
+    "announce.text": "Ajout de la prise en charge de certains pools de minage + nouvelles fonctionnalités et améliorations mineures de l’interface utilisateur",
+    "announce.link": "Rejoignez la communauté sur X"
   };
 
   function lookup(lang, key) {
